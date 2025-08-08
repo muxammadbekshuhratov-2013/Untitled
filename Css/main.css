@@ -1,0 +1,483 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.countainer{
+    max-width: 1300px;
+    padding: 20px;
+    margin: 0 auto;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1364;
+    box-shadow: 1px 1px 1px 1px skyblue;
+    height: 100px;
+    background: #FFFFFF;
+}
+.header__list{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.header__link{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 18.2px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #131117B2;
+}
+.header__select{
+    border: none;
+    outline: none;
+}
+.header__link:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;
+}
+.header__select:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;;
+}
+.header__title{
+    font-family: "Roboto";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 15px;
+    line-height: 19.5px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+.header__link-name{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 20.8px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #FFFFFF;
+    background: #019EDC;
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+.header__link-name:hover{
+    transition: 0.5s ease-in-out;
+    color: #019EDC;
+    background: #FFFFFF;
+}
+.header__list-name{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.header__countainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* --------------------------------------------Hero------------------------------- */
+.hero{
+    background-image: url(../Images/Background.svg);
+    width: 100%;
+    height: 470px;
+    background-repeat: no-repeat;
+    margin-top: 45px;
+}
+.hero__title{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #FFFFFF;
+}
+.hero__text{
+    font-family: "Roboto";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 26.4px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #FFFFFF;
+}
+.hero__link{
+    font-family: "Roboto";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 26.4px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+/* ----------------------Home----------------------- */
+.home{
+    margin-top: 100px;
+}
+.home__title{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.home__link{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #017BA6;
+}
+.home__span{
+    color: #000000;
+    font-weight: 900;
+}
+.home__link:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;
+}
+.home__span:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;
+}
+.home__list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.home__title-name{
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 17px;
+    line-height: 25.5px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.home__list-name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* ------------------------Slider------------------ */
+.slider{
+    margin-top: 100px;
+}
+.slider__title{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #222222;
+}
+.slider__link{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #017BA6;
+}
+.slider__span{
+    color: #000000;
+}
+.slider__link:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;
+}
+.slider__span:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;
+}
+.slider__list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.slider__title-name{
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 17px;
+    line-height: 25.5px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #222222;
+}
+.slider__text{
+    font-family: "Roboto";
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 12px;
+    line-height: 19.8px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #222222;
+    margin-bottom: 50px;
+}
+.slider__link-name{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 15px;
+    line-height: 24.75px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #FFFFFF;
+    background: #019EDC;
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+.slider__link-name:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;
+    background: #FFFFFF;
+}
+.slider__span-name{
+    font-family: "Roboto";
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 12px;
+    line-height: 19.8px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #333333;
+    text-decoration: line-through;    
+}
+/* --------------------Splide--------------------- */
+.splide{
+    margin-top: 100px;
+}
+.splide__title{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #222222;
+}
+.splide__link{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #017BA6;
+}
+.splide__span{
+    color: #000000;
+}
+.splide__link:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;
+}
+.splide__span:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;
+}
+.splide__title-name{
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 17px;
+    line-height: 25.5px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #000000;
+}
+.splide__text{
+    font-family: "Roboto";
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 12px;
+    line-height: 19.8px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #000000;
+    margin-bottom: 40px;
+}
+
+.splide__link-name{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 15px;
+    line-height: 24.75px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #FFFFFF;
+    background: #019EDC;
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+.splide__link-name:hover{
+    color: skyblue;
+    transition: 0.5s ease-in-out;
+    background: #FFFFFF;   
+}
+.splide__list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* -----------------------Wrapper------------------------ */
+.wrapper{
+    margin-top: 100px;
+}
+.wrapper__title-name{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #222222;
+}
+.wrapper__title{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #FFFFFF;
+}
+.wrapper__text{
+    font-family: "Roboto";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 26.4px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #E0E0E0;
+}
+.wrapper__item{
+    text-align: center;
+}
+.wrapper__list{
+    background: #222222;
+    border-radius: 20px;
+    padding: 20px 20px 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* -----------------About-------------------- */
+.about{
+    margin-top: 100px;
+}
+.about__title{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #222222;
+}
+.about__img{
+    margin: 20px;
+    top: 20px;
+    bottom: 20px;
+    right: 20px;
+    left: 20px;
+}
+.about__item{
+    border: 1px solid #E7E7E7;
+    width: 300px;
+    height: 140px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.about__list{
+    display: flex;
+    flex-wrap: wrap;
+}
+/* -------------------Footer--------------- */
+.footer{
+    background: #222222;
+}
+.footer__countainer{
+    background: #222222;
+    padding: 20px;
+}
+.footer__img{
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+.footer__list{
+    margin-bottom: 100px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+.footer__title{
+    color: #FFFFFF;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 26.4px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.footer__link{
+    font-family: "Roboto";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 26.4px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #FFFFFF;
+}
+.footer__box{
+    display: flex;
+    justify-content: space-between;
+}
+.footer__link:hover{
+    transition: 0.5s ease-in-out;
+    color: skyblue;
+}
